@@ -1,1 +1,1 @@
-# reversy
+# Othello Game
